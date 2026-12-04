@@ -193,7 +193,7 @@ make rv APP=game
 
 **3. Bitstream di Vivado 2026.1** (Window → Tcl Console, gunakan `/`)
 ```tcl
-cd C:/lokasi/rv32-game-kit
+cd C:/Proyek_Kelompok 2/rv32-game-kit
 source hw/vivado/create_project.tcl
 source hw/vivado/build_bitstream.tcl
 ```
