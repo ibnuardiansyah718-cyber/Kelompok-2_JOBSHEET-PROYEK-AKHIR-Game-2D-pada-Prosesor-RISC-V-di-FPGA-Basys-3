@@ -238,7 +238,7 @@ Tiga baris pertama diukur lewat simulasi GHDL pada inti RISC-V. Baris profil gam
 | Loop ALU, 200 iterasi | 800 | **800** ✅ | [isi] |
 | Loop load, 200 iterasi | 1.400 | **1.400** ✅ | [isi] |
 | Satu frame VGA | 420.000 | **419.998** ✅ | [isi] |
-| **Satu frame total (maks, bermain)** | ≤ 420.000 | | [isi] |
+| **Satu frame total (maks, bermain)** | ≤ 420.000 | **420.000**| [isi] |
 
 ## 📊 Sumber Daya FPGA
 
