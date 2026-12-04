@@ -22,7 +22,6 @@ Semester Gasal 2026/2027
 
 <img src="Menu%20Utama.png" width="30%" alt="Menu utama">&nbsp;
 <img src="Mode%20Classic.png" width="30%" alt="Bermain">&nbsp;
-<img src="docs/gameover.png" width="30%" alt="Game over">
 
 </div>
 
@@ -32,10 +31,10 @@ Semester Gasal 2026/2027
 
 | No | Nama | NIM | Peran |
 |:--:|---|:--:|---|
-| 1 | Ibnu Fikri Ardiansyah | 25090620001 | Integrasi game, build di Vivado dan pembuatan bitstream, pengelolaan repositori GitHub |
-| 2 | Maulana Marsaa | 25090620005 | Pengujian di board Basys 3 (VGA, keyboard, 7-segment) dan perekaman video demo |
-| 3 | Ahmad Khoir Mustajib | 25090620009 | Dokumentasi: screenshot, foto kegiatan, dan pengisian tabel hasil pengamatan |
-| 4 | Azalia Kayana Pasha | 25090620007 | Penyusunan laporan |
+| 1 | Ibnu Fikri Ardiansyah | 25090620001 | Integrasi game, build di Vivado dan pembuatan bitstream,  Pengujian di Board Basys 3,Pengelolaan Repositori GitHub |
+| 2 | Maulana Marsaa | 25090620005 |Integrasi game, build di Vivado dan pembuatan bitstream, Pengujian di Board Basys 3 |
+| 3 | Ahmad Khoir Mustajib | 25090620009 | Dokumentasi: screenshot, foto kegiatan, dan pengisian tabel hasil pengamatan dan penyusunan Laporan |
+| 4 | Azalia Kayana Pasha | 25090620007 | Dokumentasi: screenshot, foto kegiatan, dan pengisian tabel hasil pengamatan dan Penyusunan Laporan  |
  Pengujian fitur game (mode, pesawat, power-up, boss) dan persiapan presentasi |
 ## 📸 Tampilan
 
@@ -54,6 +53,10 @@ Semester Gasal 2026/2027
 | <img src="Ulti.png" width="360" alt="Ulti"> | <img src="Pause.png" width="360" alt="Jeda"> |
 
 | Victory |
+|:--:|
+| <img src="Victory.png" width="360" alt="Victory"> |
+
+| Game Over |
 |:--:|
 | <img src="Victory.png" width="360" alt="Victory"> |
 
