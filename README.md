@@ -44,19 +44,19 @@ Semester Gasal 2026/2027
 
 | Menu utama | Hangar (pilih pesawat) |
 |:--:|:--:|
-| <img src="docs/menu.png" width="360" alt="Menu utama"> | <img src="docs/hangar.png" width="360" alt="Hangar"> |
+| <img src="Menu Utama.png" width="360" alt="Menu utama"> | <img src="Hangar.png" width="360" alt="Hangar"> |
 
 | Mode Classic | Mode Boss Rush |
 |:--:|:--:|
-| <img src="docs/main.png" width="360" alt="Classic"> | <img src="docs/boss.png" width="360" alt="Boss Rush"> |
+| <img src="Mode Classic.png" width="360" alt="Classic"> | <img src="Boss Rush.png" width="360" alt="Boss Rush"> |
 
 | Power-up dan Ulti | Jeda |
 |:--:|:--:|
-| <img src="docs/ulti.png" width="360" alt="Ulti"> | <img src="docs/pause.png" width="360" alt="Jeda"> |
+| <img src="Ulti.png" width="360" alt="Ulti"> | <img src="pause.png" width="360" alt="Jeda"> |
 
 | Game over | Victory |
 |:--:|:--:|
-| <img src="docs/gameover.png" width="360" alt="Game over"> | <img src="docs/victory.png" width="360" alt="Victory"> |
+| <img src="gameover.png" width="360" alt="Game over"> | <img src="victory.png" width="360" alt="Victory"> |
 
 </div>
 
