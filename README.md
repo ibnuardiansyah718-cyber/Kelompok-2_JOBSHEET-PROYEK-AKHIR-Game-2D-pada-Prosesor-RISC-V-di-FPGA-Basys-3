@@ -35,7 +35,7 @@ Semester Gasal 2026/2027
 | 2 | Maulana Marsaa | 25090620005 |Integrasi game, build di Vivado dan pembuatan bitstream, Pengujian di Board Basys 3 |
 | 3 | Ahmad Khoir Mustajib | 25090620009 | Dokumentasi: screenshot, foto kegiatan, dan pengisian tabel hasil pengamatan dan penyusunan Laporan |
 | 4 | Azalia Kayana Pasha | 25090620007 | Dokumentasi: screenshot, foto kegiatan, dan pengisian tabel hasil pengamatan dan Penyusunan Laporan  |
- Pengujian fitur game (mode, pesawat, power-up, boss) dan persiapan presentasi |
+
 ## 📸 Tampilan
 
 <div align="center">
@@ -52,13 +52,9 @@ Semester Gasal 2026/2027
 |:--:|:--:|
 | <img src="Ulti.png" width="360" alt="Ulti"> | <img src="Pause.png" width="360" alt="Jeda"> |
 
-| Victory |
+|**Victory** |**Game Over** |
 |:--:|
-| <img src="Victory.png" width="360" alt="Victory"> |
-
-| Game Over |
-|:--:|
-| <img src="Victory.png" width="360" alt="Victory"> |
+| <img src="Victory.png" width="360" alt="Victory"> | <img src="Game_Over.png" width="360" alt="Game Over"> |
 
 </div>
 
