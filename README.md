@@ -53,7 +53,7 @@ Semester Gasal 2026/2027
 | <img src="Ulti.png" width="360" alt="Ulti"> | <img src="Pause.png" width="360" alt="Jeda"> |
 
 |**Victory** |**Game Over** |
-|:--:|
+|:--:|:--:|
 | <img src="Victory.png" width="360" alt="Victory"> | <img src="Game_Over.png" width="360" alt="Game Over"> |
 
 </div>
