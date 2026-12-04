@@ -32,8 +32,8 @@ Semester Gasal 2026/2027
 
 | No | Nama | NIM | Peran |
 |:--:|---|:--:|---|
-| 1 | Ibnu Fikri Ardiansyah | 2509062001 | Integrasi game, build di Vivado dan pembuatan bitstream, pengelolaan repositori GitHub |
-| 2 | Maulana Marsaa | 2509062005 | Pengujian di board Basys 3 (VGA, keyboard, 7-segment) dan perekaman video demo |
+| 1 | Ibnu Fikri Ardiansyah | 25090620001 | Integrasi game, build di Vivado dan pembuatan bitstream, pengelolaan repositori GitHub |
+| 2 | Maulana Marsaa | 25090620005 | Pengujian di board Basys 3 (VGA, keyboard, 7-segment) dan perekaman video demo |
 | 3 | Ahmad Khoir Mustajib | 25090620009 | Dokumentasi: screenshot, foto kegiatan, dan pengisian tabel hasil pengamatan |
 | 4 | Azalia Kayana Pasha | 25090620007 | Penyusunan laporan |
  Pengujian fitur game (mode, pesawat, power-up, boss) dan persiapan presentasi |
