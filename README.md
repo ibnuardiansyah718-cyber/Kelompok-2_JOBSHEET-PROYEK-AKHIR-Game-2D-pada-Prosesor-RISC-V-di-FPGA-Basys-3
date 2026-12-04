@@ -20,8 +20,8 @@ Semester Gasal 2026/2027
 
 <br>
 
-<img src="docs/menu.png" width="30%" alt="Menu utama">&nbsp;
-<img src="docs/main.png" width="30%" alt="Bermain">&nbsp;
+<img src="Menu%20Utama.png" width="30%" alt="Menu utama">&nbsp;
+<img src="Mode%20Classic.png" width="30%" alt="Bermain">&nbsp;
 <img src="docs/gameover.png" width="30%" alt="Game over">
 
 </div>
