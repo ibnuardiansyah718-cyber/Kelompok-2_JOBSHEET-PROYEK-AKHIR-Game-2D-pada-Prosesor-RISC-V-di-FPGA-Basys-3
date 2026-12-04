@@ -37,26 +37,25 @@ Semester Gasal 2026/2027
 | 3 | Ahmad Khoir Mustajib | 25090620009 | Dokumentasi: screenshot, foto kegiatan, dan pengisian tabel hasil pengamatan |
 | 4 | Azalia Kayana Pasha | 25090620007 | Penyusunan laporan |
  Pengujian fitur game (mode, pesawat, power-up, boss) dan persiapan presentasi |
-
 ## 📸 Tampilan
 
 <div align="center">
 
 | Menu utama | Hangar (pilih pesawat) |
 |:--:|:--:|
-| <img src="Menu Utama.png" width="360" alt="Menu utama"> | <img src="Hangar.png" width="360" alt="Hangar"> |
+| <img src="Menu%20Utama.png" width="360" alt="Menu utama"> | <img src="Hangar.png" width="360" alt="Hangar"> |
 
 | Mode Classic | Mode Boss Rush |
 |:--:|:--:|
-| <img src="Mode Classic.png" width="360" alt="Classic"> | <img src="Boss Rush.png" width="360" alt="Boss Rush"> |
+| <img src="Mode%20Classic.png" width="360" alt="Classic"> | <img src="Boss%20Rush.png" width="360" alt="Boss Rush"> |
 
 | Power-up dan Ulti | Jeda |
 |:--:|:--:|
-| <img src="Ulti.png" width="360" alt="Ulti"> | <img src="pause.png" width="360" alt="Jeda"> |
+| <img src="Ulti.png" width="360" alt="Ulti"> | <img src="Pause.png" width="360" alt="Jeda"> |
 
-| Game over | Victory |
-|:--:|:--:|
-| <img src="gameover.png" width="360" alt="Game over"> | <img src="victory.png" width="360" alt="Victory"> |
+| Victory |
+|:--:|
+| <img src="Victory.png" width="360" alt="Victory"> |
 
 </div>
 
