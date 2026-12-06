@@ -282,12 +282,7 @@ docs/            screenshot game
 | Alat bantu AI | Dipakai untuk |
 |---|---|
 | **Claude (Anthropic)** | Memandu langkah kerja proyek (instalasi tools, repositori GitHub, Vivado, pembuatan bitstream, pemecahan masalah); memeriksa hasil build dan pemanggilan perkalian/pembagian software; menyusun naskah presentasi dan README. Untuk tugas hardware: merancang dan menguji periferal timer (`cycle_timer.vhd`, `tb_timer.vhd`, `timer_test`, `game_profile`) |
-| **[isi nama alat AI]** | **[isi: bagian `sw/game/game.c` (SPACE RV32) yang dibuat dengan bantuan alat ini, mis. kerangka, mode, hangar, boss]** |
-
-- Seluruh keluaran AI dijalankan dan diuji oleh kelompok (di laptop dan di board) sebelum dipakai.
-- Tidak ada kode yang disalin dari kelompok lain.
-
----
+| **Gemini** | Memandu untuk pembuatan kode program fitur-fitur game |
 
 ## Referensi
 
