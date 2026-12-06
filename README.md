@@ -205,15 +205,19 @@ source hw/vivado/build_bitstream.tcl
 ## 🧠 Arsitektur SoC
 
 ```mermaid
-flowchart LR
+flowchart TB
     CPU["Inti RV32I<br/>multi-cycle, 25 MHz"] <--> BUS{{"Bus MMIO"}}
-    BUS <--> MEM["Memori utama<br/>32 KB (8 RAMB36)"]
-    BUS <--> FB["Framebuffer 160×120<br/>RGB332 (8 RAMB36)"]
+    KB["Keyboard USB<br/>PS/2 lewat PIC24"] --> BUS
+    BUS <--> M1["Memori utama<br/>32 KB, 8 RAMB36"]
+    BUS <--> FB["Framebuffer 160×120<br/>RGB332, 8 RAMB36"]
     FB --> VGA["VGA 640×480 @ 60 Hz"]
-    KB["Keyboard USB<br/>(PS/2 lewat PIC24)"] --> BUS
     BUS --> SEG["7-segment · LED"]
-    BUS <--> TIM["⏲️ Timer siklus 32 bit<br/>0x2000_0020"]
+    BUS <--> TIM["Timer siklus 32 bit<br/>0x2000_0020"]
     BUS <--> MISC["FRAME · RAND · BTN · SW"]
+    classDef core fill:#EEEDFE,stroke:#534AB7,color:#26215C
+    classDef dev fill:#E1F5EE,stroke:#0F6E56,color:#04342C
+    class CPU,BUS core
+    class KB,M1,FB,VGA,SEG,TIM,MISC dev
 ```
 
 ## ⏲️ Tugas Hardware: Periferal Timer Siklus
@@ -233,7 +237,7 @@ Penghitung siklus clock **32 bit** yang dapat dibaca CPU, dipakai mengukur waktu
 
 Tiga baris pertama diukur lewat simulasi GHDL pada inti RISC-V. Baris profil game diisi dari hasil pengukuran game ini di Basys 3.
 
-| Pengukuran | Harapan | Simulasi |**
+| Pengukuran | Harapan | Simulasi|**
 |---|--:|--:|--:|
 | Loop ALU, 200 iterasi | 800 | **800** ✅ | 
 | Loop load, 200 iterasi | 1.400 | **1.400** ✅ | 
