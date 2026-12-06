@@ -289,17 +289,6 @@ docs/            screenshot game
 
 ---
 
-<div align="center">
-
-Dibuat untuk Mata Kuliah **Sistem Tertanam** · Prodi D4 Teknik Elektronika · FV UNY
-
-</div>
-
----
-
-<details>
-<summary><b>📘 README bawaan RV32 Game Kit (referensi)</b></summary>
-
 ## Referensi
 
 - S. Harris & D. Harris, *Digital Design and Computer Architecture: RISC-V Edition*, 2021 (Bab 6, 7, 9).
